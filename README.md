@@ -10,11 +10,9 @@
 
 ## Requirements
 
-* You must have the following installed:
-  * Python 3
-
-* The code was written for:
-  * Python 3
+## Requirements
+- Python 3.x
+- [Mutagen](https://mutagen.readthedocs.io/) (see `requirements.txt`)
 
 ## Use a Virtual Environment
 
