@@ -1,14 +1,12 @@
 # mp3Scan utility in Python
 
-This repo contains the `mp3scan` utility in Python code.
+**mp3scan** is a Python CLI tool powered by Mutagen to inspect audio properties (CBR/VBR), ID3v1/v2 tags, embedded lyrics, and album art from **MP3** files.
 
-This utility extracts information from an MP3 file, including:
-
-* MPEG audio
-* ID3 v1 tag
-* ID3 v2 tag
-* Embedded Lyrics
-* Embedded Album Art
+### Extracted Information
+- MPEG audio properties (including CBR/VBR detection)
+- ID3v1 and ID3v2 tags
+- Embedded lyrics
+- Embedded album art
 
 ## Requirements
 
