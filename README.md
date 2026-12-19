@@ -10,7 +10,6 @@
 
 ## Requirements
 
-## Requirements
 - Python 3.x
 - [Mutagen](https://mutagen.readthedocs.io/) (see `requirements.txt`)
 
