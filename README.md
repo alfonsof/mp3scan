@@ -10,8 +10,8 @@
 
 ## Requirements
 
-- Python 3.x
-- [Mutagen](https://mutagen.readthedocs.io/) (see `requirements.txt`)
+- **Python**: 3.x
+- **Packages** (in `requirements.txt`): [`Mutagen`](https://mutagen.readthedocs.io/), `pillow`.
 
 ## Use a Virtual Environment
 
